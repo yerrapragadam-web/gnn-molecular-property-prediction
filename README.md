@@ -40,7 +40,7 @@ Qualitative solubility predictions from SMILES strings converted into PyTorch Ge
 ## Repository Contents
 
 * [Colab Notebook (.ipynb)](GNN_Drug_Discovery_ESOL_Tox21.ipynb) — Complete runnable code for ESOL training, drug case-study inference, and Tox21 multi-task toxicity screening.
-* [Project Technical Report (PDF)](GNN_Drug_Discovery_Report.pdf) — 2-page summary of architecture, training progression, and benchmark metrics.
+* [Project Technical Report (PDF)](https://github.com/yerrapragadam-web/gnn-molecular-property-prediction/blob/main/GNN_Drug_Discovery_Report%20(3).pdf) — 2-page summary of architecture, training progression, and benchmark metrics.
 
 ---
 
